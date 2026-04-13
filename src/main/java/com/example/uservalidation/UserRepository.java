@@ -12,7 +12,7 @@ public class UserRepository {
 
     /**
      * Adds a user to the repository after validating its data.
-     
+
      * - @param user the user to be added
      * - @throws InvalidUserDataException if the user data is invalid
      */
@@ -33,7 +33,7 @@ public class UserRepository {
 
         // Validate age
         if (user.getAge() < 0) {
-            errors.add("Age cannot be negative");
+            errors.add("Invalid age: " + user.getAge() + ". Age cannot be negative");
         }
 
         // If there are validation errors, throw a single exception with all messages
